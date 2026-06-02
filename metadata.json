@@ -1,0 +1,6 @@
+{
+  "name": "Nepal 3D Architectural Showcase",
+  "description": "An interactive 3D showcase of iconic Nepalese architectural designs with customizable lighting controls, smooth camera preset animations, and details on iconic landmarks like Nyatapola Temple and Boudhanath Stupa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
